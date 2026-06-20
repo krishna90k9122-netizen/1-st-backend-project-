@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Add Task</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <%- include('navbar') %>
+ 
+  <div class="container">
+     <h2>Add New Task</h2>
+
+    <form action="/sucess" method="post">
+    <!-- Task title -->
+    <label for="title" id="bond"><strong>Task Title:</strong></label><br>
+    <input type="text" id="title" name="title" placeholder="Enter task title" required><br><br>
+
+    <!-- Task description -->
+    <label for="desc" id="bond"><strong> Description:</strong></label><br>
+    <textarea id="desc" name="desc" rows="4" cols="30" placeholder="Enter task description"></textarea><br><br>
+
+    <!-- Due date -->
+    <label for="due">Due Date:</label><br>
+    <input type="date" id="due" name="due"><br><br>
+
+    <!-- Submit -->
+    <button type="submit">Add Task</button>
+    
+  </form>
+  </div>
+</body>
+</html>

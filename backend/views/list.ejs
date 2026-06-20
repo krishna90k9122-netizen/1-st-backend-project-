@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="style.css">
+<body>
+    
+<%- include('navbar') %>
+<div id="edit1">
+    <h2>Task List</h2>
+   <ul id="edit2">
+  <% for(let i = 0; i < result.length; i++) { %>
+    <li>
+      <div id="edit3">
+        <%= result[i].title %>
+      </div>
+      <div id="edit4">
+        <%= result[i].desc %>
+      </div>
+      <br>
+      <a href="/delete/<%= result[i]._id %>" id="delete">Delete</a>
+      <br>
+      <br>
+      <a href="/update/<%= result[i]._id %>" id="update">Update</a>
+    </li>
+  <% } %>
+
+</ul>
+
+</div>
+
+
+<a href="/add">Add New Task</a>
+
+</body>
+</html>

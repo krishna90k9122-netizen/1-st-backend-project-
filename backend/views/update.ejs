@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Add Task</title>
+  <style>
+    /* 3D Update Button */
+#update {
+  display: inline-block;
+  padding: 12px 25px;
+  background: linear-gradient(145deg, #2196F3, #0b79d0);
+  color: white;
+  font-weight: bold;
+  border: none;
+  border-radius: 30px;
+  box-shadow: 8px 8px 16px #0b79d0, -8px -8px 16px #64b5f6;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+#update:hover {
+  transform: translateY(-3px);
+  box-shadow: 12px 12px 24px #0b79d0, -12px -12px 24px #64b5f6;
+}
+
+#update:active {
+  transform: translateY(2px);
+  box-shadow: inset 4px 4px 8px #0b79d0, inset -4px -4px 8px #64b5f6;
+}
+/* Page background */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background: #e0e0e0;
+  margin: 0;
+  padding: 40px;
+  color: #333;
+}
+
+/* Container with 3D card effect */
+.container {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 30px;
+  background: #e0e0e0;
+  border-radius: 20px;
+  box-shadow: 12px 12px 24px #bebebe, -12px -12px 24px #ffffff;
+}
+
+/* Headings */
+.container h2 {
+  text-align: center;
+  font-size: 24px;
+  margin-bottom: 25px;
+  color: #2e7d32;
+  text-shadow: 1px 1px 2px #ccc;
+}
+
+/* Labels */
+label {
+  font-weight: bold;
+  color: #444;
+  display: block;
+  margin-bottom: 8px;
+}
+
+/* Inputs and textarea with inset 3D look */
+input[type="text"],
+input[type="date"],
+textarea {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 12px;
+  background: #e0e0e0;
+  box-shadow: inset 6px 6px 12px #bebebe, inset -6px -6px 12px #ffffff;
+  font-size: 14px;
+  margin-bottom: 20px;
+  transition: all 0.3s ease;
+}
+
+input:focus,
+textarea:focus {
+  outline: none;
+  background: #f9f9f9;
+  box-shadow: inset 3px 3px 6px #bebebe, inset -3px -3px 6px #ffffff;
+}
+
+/* Submit button with raised 3D effect */
+button {
+  width: 100%;
+  padding: 14px;
+  border: none;
+  border-radius: 30px;
+  background: linear-gradient(145deg, #2196F3, #0b79d0);
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 8px 8px 16px #0b79d0, -8px -8px 16px #64b5f6;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+button:hover {
+  transform: translateY(-3px);
+  box-shadow: 12px 12px 24px #0b79d0, -12px -12px 24px #64b5f6;
+}
+
+button:active {
+  transform: translateY(2px);
+  box-shadow: inset 4px 4px 8px #0b79d0, inset -4px -4px 8px #64b5f6;
+}
+
+  </style>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <%- include('navbar') %>
+ 
+  <div class="container">
+     <h2>Update New Task</h2>
+
+    <form action="/sucess" method="post">
+    <!-- Task title -->
+    <input type="text" value="<%= result.title %>" name="title" placeholder="Enter task title" required>
+    <textarea id="desc" name="desc" rows="4" cols="30" placeholder="Enter task description"><%= result.desc %></textarea>
+
+
+    <!-- Due date -->
+    <label for="due">Due Date:</label><br>
+    <input type="date" id="due" name="due"><br><br>
+
+    <!-- Submit -->
+    <button type="submit">Update Task</button>
+  </form>
+  </div>
+</body>
+</html>

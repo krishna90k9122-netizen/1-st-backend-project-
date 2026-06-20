@@ -1,0 +1,250 @@
+body{
+    margin: 0;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+nav{
+    background-color: bisque;
+    padding: 20px 20px;
+}
+
+nav ul{
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    gap: 20px;
+}
+
+nav ul li{
+    display: inline;
+}
+
+nav ul li a{
+
+    color:black;
+    text-decoration: none;
+    font-weight: 500;
+    border-radius: 4px;
+
+}
+
+nav ul li a:hover{
+    background-color: white;
+
+}
+
+/* Container styling */
+.container {
+  max-width: 500px;
+  margin: 50px auto;
+  padding: 25px;
+  background: linear-gradient(145deg, #e6e6e6, #ffffff);
+  border-radius: 15px;
+  box-shadow: 8px 8px 20px #b8b8b8, -8px -8px 20px #ffffff;
+}
+
+/* Headings */
+.container h2 {
+  text-align: center;
+  font-family: 'Segoe UI', sans-serif;
+  color: #333;
+  margin-bottom: 20px;
+}
+
+/* Labels */
+label {
+  font-weight: bold;
+  color: #444;
+  display: block;
+  margin-bottom: 5px;
+}
+
+/* Inputs and textarea */
+input[type="text"],
+input[type="date"],
+textarea {
+  width: 100%;
+  padding: 10px;
+  border: none;
+  border-radius: 10px;
+  background: #f0f0f0;
+  box-shadow: inset 4px 4px 8px #c9c9c9, inset -4px -4px 8px #ffffff;
+  font-size: 14px;
+  margin-bottom: 20px;
+  transition: all 0.3s ease;
+}
+
+input:focus,
+textarea:focus {
+  outline: none;
+  background: #fff;
+  box-shadow: inset 2px 2px 5px #c9c9c9, inset -2px -2px 5px #ffffff;
+}
+
+/* Button */
+button {
+  width: 100%;
+  padding: 12px;
+  border: none;
+  border-radius: 12px;
+  background: linear-gradient(145deg, #4CAF50, #45a049);
+  color: white;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  box-shadow: 6px 6px 12px #2e7d32, -6px -6px 12px #66bb6a;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+button:hover {
+  transform: translateY(-2px);
+  box-shadow: 8px 8px 16px #2e7d32, -8px -8px 16px #66bb6a;
+}
+/* General page styling with 3D background */
+body {
+  font-family: 'Segoe UI', sans-serif;
+  margin: 0;
+  padding: 30px;
+  color: #333;
+  background: url('3d-background.png') no-repeat center center fixed;
+  background-size: cover;
+}
+
+/* Main container with 3D card effect */
+#edit1 {
+  max-width: 800px;
+  margin: 30px auto;
+  padding: 25px;
+  background: rgba(255, 255, 255, 0.85); /* semi-transparent so background shows */
+  border-radius: 20px;
+  box-shadow: 12px 12px 24px #bebebe, -12px -12px 24px #ffffff;
+}
+
+/* Task list UL */
+#edit2 {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+/* Each task LI with 3D card effect */
+#edit2 li {
+  background: #f0f0f0;
+  margin-bottom: 20px;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 8px 8px 16px #bebebe, -8px -8px 16px #ffffff;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+#edit2 li:hover {
+  transform: translateY(-5px);
+  box-shadow: 14px 14px 28px #bebebe, -14px -14px 28px #ffffff;
+}
+
+/* Title block */
+#edit3 {
+  font-size: 20px;
+  font-weight: bold;
+  color: #2e7d32;
+  margin-bottom: 10px;
+  text-shadow: 1px 1px 2px #ccc;
+}
+
+/* Description block */
+#edit4 {
+  font-size: 16px;
+  color: #555;
+  line-height: 1.5;
+}
+
+/* Add Task button link styled 3D */
+a[href="/add"] {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 12px 25px;
+  background: #e0e0e0;
+  border-radius: 30px;
+  font-weight: bold;
+  color: #2e7d32;
+  text-decoration: none;
+  box-shadow: 8px 8px 16px #bebebe, -8px -8px 16px #ffffff;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+a[href="/add"]:hover {
+  transform: translateY(-3px);
+  box-shadow: 12px 12px 24px #bebebe, -12px -12px 24px #ffffff;
+}
+/* 3D Delete Button */
+#delete {
+  display: inline-block;
+  padding: 12px 25px;
+  background: linear-gradient(145deg, #e34316, #ecaa48);
+  color: white;
+  font-weight: bold;
+  border: none;
+  border-radius: 30px;
+  box-shadow: 8px 8px 16px #e36b6b, -8px -8px 16px #ff6666;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+#delete:hover {
+  transform: translateY(-3px);
+  box-shadow: 12px 12px 24px #d26262, -12px -12px 24px #ff6666;
+}
+
+#delete:active {
+  transform: translateY(2px);
+  box-shadow: inset 4px 4px 8px #b30000, inset -4px -4px 8px #ff6666;
+}
+
+/* 3D Delete Button */
+#delete {
+  display: inline-block;
+  padding: 12px 25px;
+  background: linear-gradient(145deg, #ff4d4d, #d60000);
+  color: white;
+  font-weight: bold;
+  border: none;
+  border-radius: 30px;
+  box-shadow: 8px 8px 16px #b30000, -8px -8px 16px #ff6666;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+#delete:hover {
+  transform: translateY(-3px);
+  box-shadow: 12px 12px 24px #b30000, -12px -12px 24px #ff6666;
+}
+
+#delete:active {
+  transform: translateY(2px);
+  box-shadow: inset 4px 4px 8px #b30000, inset -4px -4px 8px #ff6666;
+}
+/* 3D Delete Button */
+#delete {
+  display: inline-block;
+  padding: 12px 25px;
+  background: linear-gradient(145deg, #ff4d4d, #d60000);
+  color: white;
+  font-weight: bold;
+  border: none;
+  border-radius: 30px;
+  box-shadow: 8px 8px 16px #b30000, -8px -8px 16px #ff6666;
+  cursor: pointer;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+#delete:hover {
+  transform: translateY(-3px);
+  box-shadow: 12px 12px 24px #b30000, -12px -12px 24px #ff6666;
+}
+
+#delete:active {
+  transform: translateY(2px);
+  box-shadow: inset 4px 4px 8px #b30000, inset -4px -4px 8px #ff6666;
+}
+
